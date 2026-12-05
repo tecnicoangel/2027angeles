@@ -53,6 +53,11 @@ body {
     margin-top: 0.5rem;
 }
 
+.product-price {
+    color: var(--logo-blue);
+    font-weight: 800;
+}
+
 .T_01 {
     margin: 0;
     padding: 0;
@@ -80,23 +85,37 @@ body {
 }
 
 .navbar .navbar-brand,
-.navbar .nav-link,
 .navbar .navbar-toggler-icon {
     color: #000000 !important;
     font-weight: 700 !important;
 }
 
 .navbar .nav-link {
+    color: var(--logo-blue) !important;
+    font-weight: 700 !important;
     opacity: 0.95;
 }
 
 .navbar .nav-link:hover,
 .navbar .nav-link.active {
-    color: #000000 !important;
+    color: #084298 !important;
 }
 
 .navbar-toggler {
-    border-color: rgba(11, 47, 75, 0.25) !important;
+    background: linear-gradient(135deg, #0d6efd, #20c997);
+    border: 1px solid rgba(13, 110, 253, 0.35) !important;
+    border-radius: 0.65rem;
+    box-shadow: 0 4px 12px rgba(13, 110, 253, 0.25);
+    transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.navbar-toggler:hover {
+    box-shadow: 0 6px 16px rgba(32, 201, 151, 0.4);
+    transform: translateY(-1px);
+}
+
+.navbar-toggler:focus-visible {
+    box-shadow: 0 0 0 0.2rem rgba(32, 201, 151, 0.35);
 }
 
 img {
@@ -231,12 +250,27 @@ footer a {
 }
 
 @media (max-width: 767.98px) {
+    .navbar-logo {
+        width: 56px;
+        height: 56px;
+        object-fit: cover;
+        border-radius: 0.75rem;
+    }
+
+    .service-hero .T_01 {
+        font-size: clamp(1.5rem, 7vw, 2rem);
+    }
+
     .service-hero {
         padding: 1.25rem !important;
     }
 
     .service-card__img {
-        height: 180px;
+        height: 170px;
+    }
+
+    .service-card .card-body {
+        padding: 1.25rem !important;
     }
 
     .service-card__title {
